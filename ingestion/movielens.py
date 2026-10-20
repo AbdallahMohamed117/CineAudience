@@ -12,3 +12,4 @@ for file in from_path.glob("*.csv"):
         TO '{out.as_posix()}'
         (FORMAT parquet, COMPRESSION zstd, ROW_GROUP_SIZE 100_000)
     """)
+    print(f"{file.name} -> {out.name}")
