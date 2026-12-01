@@ -1,2 +1,6 @@
-data/raw
-.venv
+.venv/
+data/
+
+
+*.duckdb
+.env
